@@ -45,7 +45,7 @@ from Components.MenuList import MenuList
 from Components.Label import Label
 from Components.ActionMap import ActionMap, HelpableActionMap
 from Components.PluginComponent import plugins
-from Components.config import config, ConfigInteger, ConfigSubsection, ConfigYesNo, ConfigLocations, getConfigListEntry, ConfigText, ConfigSelection
+from Components.config import config, configfile, ConfigInteger, ConfigSubsection, ConfigYesNo, ConfigLocations, getConfigListEntry, ConfigText, ConfigSelection
 from Components.ConfigList import ConfigListScreen
 from Components.VolumeControl import VolumeControl
 from Components.ServiceEventTracker import ServiceEventTracker
@@ -109,7 +109,7 @@ config.plugins.SpecialJump.show_infobar_on_jumpPreviousNextMark = ConfigSelectio
 config.plugins.SpecialJump.show_infobar = ConfigYesNo(default=True)
 config.plugins.SpecialJump.debugEnable = ConfigYesNo(default=False)
 
-config.plugins.SpecialJump.keymapFile = ConfigSelection([(p, p) for p in keymapFiles], default="keymap_classic.xml")
+config.plugins.SpecialJump.keymapFile = ConfigSelection([(p, p) for p in keymapFiles], default="keymap_FastZap_only.xml")
 
 config.plugins.SpecialJump.jump1 = ConfigSelection(fixedJumpValues, default="-15")
 config.plugins.SpecialJump.jump2 = ConfigSelection(fixedJumpValues, default="15")
@@ -222,7 +222,6 @@ config.plugins.SpecialJump.showSettingsSpecialJump2 = ConfigSelection([("show", 
 config.plugins.SpecialJump.showSettingsFixedJump = ConfigSelection([("show", _("show")), ("hide", _("hide"))], default="hide")
 config.plugins.SpecialJump.showSettingsDualZap = ConfigSelection([("show", _("show")), ("hide", _("hide"))], default="hide")
 config.plugins.SpecialJump.showSettingsSubsAudio = ConfigSelection([("show", _("show")), ("hide", _("hide"))], default="hide")
-config.plugins.SpecialJump.subToggleMode_single = ConfigSelection([("show", _("show")), ("hide", _("hide"))], default="hide")
 config.plugins.SpecialJump.showSettingsAudioVolumes = ConfigSelection([("show", _("show")), ("hide", _("hide"))], default="hide")
 config.plugins.SpecialJump.showSettingsLCDBrightness = ConfigSelection([("show", _("show")), ("hide", _("hide"))], default="hide")
 
@@ -385,7 +384,7 @@ def InfoBarPlugins__init__(self):
 		 'specialjump_channelDown': (boundFunction(self.specialjump_channelDown, "TV"), 'KEY_CHANNELDOWN combined pause/zap function'),
 		 'specialjump_channelUp': (boundFunction(self.specialjump_channelUp, "TV"), 'KEY_CHANNELUP   combined  play/zap function'),
 		 'specialjump_jumpPreviousMark': (boundFunction(self.specialjump_jumpPreviousMark, "TV"), 'jump to previous mark'),
-		 'specialjump_jumpNextMark': (boundFunction(self, specialjump_jumpNextMark, "TV"), 'jump to next mark'),
+		 'specialjump_jumpNextMark': (boundFunction(self.specialjump_jumpNextMark, "TV"), 'jump to next mark'),
 		 'specialjump_toggleMark': (boundFunction(self.specialjump_toggleMark, "TV"), 'toggle mark'),
 		 'specialjump_toggleMarkIn': (boundFunction(self.specialjump_toggleMarkIn, "TV"), 'toggle mark in'),
 		 'specialjump_toggleMarkOut': (boundFunction(self.specialjump_toggleMarkOut, "TV"), 'toggle mark out'),
@@ -456,26 +455,18 @@ def SJzapDown(self):
 	base_InfoBarChannelSelection_zapDown(self)
 
 
-def SJzap(self, enable_pipzap=False, preview_zap=False, checkParentalControl=True, ref=None, **kwargs):
+def SJzap(self, *args, **kwargs):
 	global thisZapDirection
 	# zapUp, zapDown, ChannelSelection are using ChannelSelection.zap.
 	SpecialJump.initInfoBar(SpecialJumpInstance, None)  # 'self' isn't InfoBar, pass 'None'
 	SpecialJump.initZapSpeedCounter(SpecialJumpInstance)
-	# now only done after zapping (TODO remove):
-	"""
-	if thisZapDirection != SpecialJumpInstance.fastZapDirection: # guessed wrong
-		SpecialJump.disablePredictiveRecOrPIP(SpecialJumpInstance)
-	"""
-	doPlay = kwargs.get("doPlay", None)
-	if doPlay is not None:
-		base_ChannelSelection_zap(self, enable_pipzap, preview_zap, checkParentalControl, ref, doPlay)
-	else:
-		base_ChannelSelection_zap(self, enable_pipzap, preview_zap, checkParentalControl, ref)
+	result = base_ChannelSelection_zap(self, *args, **kwargs)  # the arguments differ between the images
 	if thisZapDirection != "None":
 		SpecialJump.zapHandler(SpecialJumpInstance, thisZapDirection)
 	else:
 		SpecialJump.zapHandler(SpecialJumpInstance, "zapDown")  # P+ is a good guess for the next zap
 	thisZapDirection = "None"  # for next zap caused by anything else than SJzapUp / SJzapDown
+	return result
 
 
 def specialjump_jumpPreviousMark(self, mode):
@@ -1146,31 +1137,23 @@ class SpecialJumpConfiguration(Screen, ConfigListScreen):
 		self["config"].setList(self.list)
 
 	def save(self):
-		for x in self["config"].list:
-			x[1].save()
-		self.changedEntry()
-		global SpecialJumpInstance
+		for x in self.configList:  # also the entries of closed sections
+			x[2].save()
+		configfile.save()
 		if SpecialJumpInstance is not None:
-			SpecialJump.reloadKeymap(SpecialJumpInstance)
-		else:
-			print("SpecialJump.reloadKeymap warning: no SpecialJumpInstance yet.")
-			SpecialJump.reloadKeymap(SpecialJump(self.session))
+			SpecialJumpInstance.reloadKeymap()
 		self.close(True, self.session)
 
 	def cancel(self):
-		if self["config"].isChanged():
+		if any(x[2].isChanged() for x in self.configList):
 			self.session.openWithCallback(self.cancelConfirm, MessageBox, _("Quit without saving changes ?"), MessageBox.TYPE_YESNO, default=False)
 		else:
-			for x in self["config"].list:
-				x[1].cancel()
 			self.close(False, self.session)
 
 	def cancelConfirm(self, result):
-		if result is None or result is False:
-			pass
-		else:
-			for x in self["config"].list:
-				x[1].cancel()
+		if result:
+			for x in self.configList:
+				x[2].cancel()
 			self.close(False, self.session)
 
 #----------------------------------------------------------------------
@@ -1286,41 +1269,40 @@ class SpecialJump():
 
 		self.lastZapTime = None
 
-		self.activeKeyMap = "keymap_classic.xml"
+		self.activeKeyMap = None
+		self.removeKeymapLink()
 		self.reloadKeymap()
 
+	def removeKeymapLink(self):
+		# Older versions selected the keymap with a link keymap.xml, which enigma2 loads together with the plugin.
+		link = resolveFilename(SCOPE_PLUGINS, "Extensions/SpecialJump/keymap.xml")
+		if os.path.islink(link):
+			keymapparser.removeKeymap(link)
+			linked = os.path.basename(os.readlink(link))
+			if linked in keymapFiles:
+				config.plugins.SpecialJump.keymapFile.value = linked
+				config.plugins.SpecialJump.keymapFile.save()
+			try:
+				os.remove(link)
+			except OSError as err:
+				print("[SpecialJump] %s" % err)
+
 	def reloadKeymap(self):
-		if config.plugins.SpecialJump.keymapFile.getValue() != self.activeKeyMap:
-			error = False
-			keymap = os.path.join(resolveFilename(SCOPE_PLUGINS, "Extensions/SpecialJump/"), self.activeKeyMap)
-			if fileExists(keymap):
-				try:
-					keymapparser.removeKeymap(keymap)
-					print("keymap for plugin SpecialJump (%s) removed." % keymap)
-				except Exception as exc:
-					print("keymap for plugin SpecialJump (%s) failed to remove: " % keymap, exc)
-					error = True
-			else:
-				print("keymap for plugin SpecialJump (%s) not found for removal." % keymap)
-				error = True
-
-			keymap = os.path.join(resolveFilename(SCOPE_PLUGINS, "Extensions/SpecialJump/"), config.plugins.SpecialJump.keymapFile.getValue())
-			if fileExists(keymap):
-				try:
-					keymapparser.readKeymap(keymap)
-					print("keymap for plugin SpecialJump (%s) loaded." % keymap)
-					self.activeKeyMap = config.plugins.SpecialJump.keymapFile.getValue()
-				except Exception as exc:
-					print("keymap for plugin SpecialJump (%s) failed to load: " % keymap, exc)
-					error = True
-			else:
-				print("keymap for plugin SpecialJump (%s) not found." % keymap)
-				error = True
-
-			Console().ePopen("ln -fs %s %s" % (keymap, os.path.join(resolveFilename(SCOPE_PLUGINS, "Extensions/SpecialJump/"), "keymap.xml")))
-
-			if error:
-				self.session.open(MessageBox, _("Could not change keymap. Check that files exist and see log file for details."), type=MessageBox.TYPE_ERROR, timeout=30)
+		selected = config.plugins.SpecialJump.keymapFile.value
+		if selected == self.activeKeyMap:
+			return
+		folder = resolveFilename(SCOPE_PLUGINS, "Extensions/SpecialJump/")
+		if self.activeKeyMap:
+			keymapparser.removeKeymap(os.path.join(folder, self.activeKeyMap))
+			self.activeKeyMap = None
+		try:
+			if not fileExists(os.path.join(folder, selected)):
+				raise OSError("%s not found" % selected)
+			keymapparser.readKeymap(os.path.join(folder, selected))
+			self.activeKeyMap = selected
+		except Exception as err:
+			print("[SpecialJump] keymap %s failed to load: %s" % (selected, err))
+			self.session.open(MessageBox, _("Could not change keymap. Check that files exist and see log file for details."), type=MessageBox.TYPE_ERROR, timeout=30)
 
 	def showTimeBetweenKeys(self):
 		if self.lastZapTime is not None:
@@ -1368,6 +1350,7 @@ class SpecialJump():
 			if config.plugins.SpecialJump.debugEnable.getValue():
 				print("evRecordStopped externally, nulling the pointer of the pseudo recording")
 			self.fastZapRecService = None
+			self.zapPredictiveService = None
 
 	def specialJumpEMCpin(self, parent):
 		from Screens.InputBox import PinInput
@@ -1522,7 +1505,7 @@ class SpecialJump():
 	def myDivide(self, a, b):
 		if (b == 0):
 			return -1
-		return a / b
+		return a // b
 
 	def specialJumpStartZapUpTimer(self):
 		self.SJZapUpTimer.stop()
@@ -1607,7 +1590,7 @@ class SpecialJump():
 				ind2 = self.zap_list_ind2.index('??')
 		else:
 			ind2 = self.zap_list_ind2.index('??')
-		if self.zap_time_event_counter == config.plugins.SpecialJump.zapspeedMeasureTimeout_ms.getValue() / self.zap_time_event_counter_ms:
+		if self.zap_time_event_counter * self.zap_time_event_counter_ms >= config.plugins.SpecialJump.zapspeedMeasureTimeout_ms.getValue():
 			if self.zap_time_res_0_seen:
 				if config.plugins.SpecialJump.debugEnable.getValue():
 					print("illegal zap time")
@@ -1960,7 +1943,7 @@ class SpecialJump():
 					if direction == "zapDown":
 						direction = "zapUp"
 					else:
-						direction == "zapDown"
+						direction = "zapDown"
 				else:  # 33% fast zap mode off
 					config.plugins.SpecialJump.fastZapEnable.setValue(False)
 			self.SJZapBenchmarkTimer.start(config.plugins.SpecialJump.fastZapBenchmarkTime_ms.getValue())  # auto zap
@@ -2007,7 +1990,10 @@ class SpecialJump():
 			print("zapPredictive 1")
 		self.disablePredictiveRecOrPIP()
 
-		storeService = self.InfoBar_instance.servicelist.getCurrentSelection()
+		servicelist = self.InfoBar_instance.servicelist
+		storeService = servicelist.getCurrentSelection()
+		storePath = servicelist.servicePath[:]
+		storeStartRoot = servicelist.startRoot
 
 		if self.fastZapDirection == "zapDown":
 			#predictive zapDown: same algorithm as in InfoBarGenerics/zapDown
@@ -2027,7 +2013,7 @@ class SpecialJump():
 								isPlayable = self.session.pip.isPlayableForPipService(cur)
 							else:
 								isPlayable = isPlayableForCur(cur)
-						if cur and (cur.toString() == prev or isPlayable):
+						if not cur or cur.toString() == prev or isPlayable:
 							break
 			else:
 				self.InfoBar_instance.servicelist.moveDown()
@@ -2049,12 +2035,21 @@ class SpecialJump():
 								isPlayable = self.session.pip.isPlayableForPipService(cur)
 							else:
 								isPlayable = isPlayableForCur(cur)
-						if cur and (cur.toString() == prev or isPlayable):
+						if not cur or cur.toString() == prev or isPlayable:
 							break
 			else:
 				self.InfoBar_instance.servicelist.moveUp()
 
 		fastZapNextService = self.InfoBar_instance.servicelist.getCurrentSelection()
+
+		if servicelist.servicePath != storePath:  # the next service is in another bouquet, go back
+			servicelist.servicePath[:] = storePath
+			servicelist.setRoot(storePath[-1])
+			servicelist.startRoot = storeStartRoot
+		servicelist.setCurrentSelection(storeService)
+		if not fastZapNextService or not fastZapNextService.valid():
+			self.zapPredictiveService = None
+			return
 
 		if self.compareTSIDandNamespace(storeService, fastZapNextService) and not config.plugins.SpecialJump.preloadIfSameTSID.value:
 			if config.plugins.SpecialJump.debugEnable.getValue():
@@ -2064,7 +2059,6 @@ class SpecialJump():
 			self.enablePredictiveRecOrPIP(fastZapNextService)
 			self.zapPredictiveService = fastZapNextService.toString()
 
-		self.InfoBar_instance.servicelist.setCurrentSelection(storeService)
 		if config.plugins.SpecialJump.debugEnable.getValue():
 			print("zapPredictive 2")
 
@@ -2244,6 +2238,8 @@ class SpecialJump():
 		return self.volctrl.getVolume()
 
 	def setAudioVolume(self, volume):
+		if volume == "no_change":
+			return
 		self.volctrl.setVolume(int(volume), int(volume))
 
 	def setAudioTrack(self, track):
@@ -2339,7 +2335,7 @@ class SpecialJump():
 		selectedidx = -1
 		service = self.session.nav.getCurrentService()
 		subtitle = service and service.subtitle()
-		subtitlelist = subtitle and subtitle.getSubtitleList()
+		subtitlelist = subtitle and subtitle.getSubtitleList() or []
 		for x in subtitlelist:
 			number = str(x[1])
 			description = '?'
@@ -2416,7 +2412,7 @@ class SpecialJump():
 	def getSeek(self):
 		service = self.session.nav.getCurrentService()
 		if service is None:
-			self.session.open(MessageBox, _("SpecialJump: no service%d"), type=MessageBox.TYPE_ERROR, timeout=2)
+			self.session.open(MessageBox, _("SpecialJump: no service"), type=MessageBox.TYPE_ERROR, timeout=2)
 			return
 		seek = service.seek()
 		#if seek is None or not seek.isCurrentlySeekable():
@@ -2445,9 +2441,9 @@ class SpecialJump():
 			ts = service and service.timeshift()
 			if ts is not None:
 				timeshift_filename = ts.getTimeshiftFilename()
-				if timeshift_filename != '':
-					timeshift_file_kB = os.path.getsize(timeshift_filename) / 1024
-				else:
+				try:
+					timeshift_file_kB = os.path.getsize(timeshift_filename) // 1024
+				except OSError:  # no file yet, or time shift in the memory
 					timeshift_file_kB = -1
 			else:
 				timeshift_file_kB = -1
@@ -2492,7 +2488,7 @@ class SpecialJump():
 						selected_track = (selected_track + 1)
 				else:  # 'onoff'
 					if selected_track == -1:
-						selected_track = self.SJLastSubsTrack
+						selected_track = self.SJLastSubsTrack if self.SJLastSubsTrack < n else 0
 					else:
 						self.SJLastSubsTrack = selected_track
 						selected_track = -1
@@ -2528,8 +2524,7 @@ class SpecialJump():
 
 	def setLCDBrightness(self, value):
 		#self.LCD_instance.setBright(value)
-		value *= 255
-		value /= 10
+		value = value * 255 // 10
 		if value > 255:
 			value = 255
 		eDBoxLCD.getInstance().setLCDBrightness(value)
@@ -2691,7 +2686,6 @@ class SpecialJump():
 			if bestdiff >= 0:
 				nearest = [0, False]
 		for cp in self.cut_list:
-			print("Fisch", cp, markType, cp[0], pts)
 			if cp[1] == markType:
 				diff = cmp(cp[0] - pts)
 				if diff >= 0 and (nearest is None or bestdiff > diff):
