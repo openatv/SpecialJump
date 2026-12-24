@@ -1,0 +1,752 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 16:15+0100\n"
+"PO-Revision-Date: 2017-06-08 11:03+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: nl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Poedit 2.0.2\n"
+"X-Poedit-Basepath: ../../../../../../../..\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Poedit-SearchPath-0: .\n"
+
+#, python-format
+msgid "%s zap t="
+msgstr ""
+
+msgid "'default' uses the setting for skips."
+msgstr ""
+
+msgid "1-2-n-off-1-2-n-off"
+msgstr ""
+
+msgid "ASS file"
+msgstr ""
+
+msgid "About SpecialJump"
+msgstr ""
+
+msgid "Active keymap"
+msgstr ""
+
+#, python-format
+msgid "Active recordings: %d"
+msgstr ""
+
+msgid "After jumping from timeshift to live TV, block zapping for"
+msgstr ""
+
+msgid "After stopping timeshift by 'long OK', allow zapping for"
+msgstr ""
+
+msgid "Also preload next channel if it is on the same transponder (recommended)"
+msgstr ""
+
+msgid "Audio toggle infobox anchor"
+msgstr ""
+
+msgid "Audio toggle infobox timeout"
+msgstr ""
+
+msgid "Audio toggle infobox verbosity"
+msgstr ""
+
+msgid "Audio toggle infobox x position"
+msgstr ""
+
+msgid "Audio toggle infobox y position"
+msgstr ""
+
+msgid "Author"
+msgstr ""
+
+msgid "Auto-zap benchmark mode (debug only, random hit/miss/off)"
+msgstr ""
+
+msgid "Auto-zap benchmark mode time between zaps [ms]"
+msgstr ""
+
+msgid "Avoid double actions of a key"
+msgstr ""
+
+msgid "Call the plugin CutListEditor"
+msgstr ""
+
+msgid "Call the plugin MovieCut"
+msgstr ""
+
+msgid "Cinema mode: the LCD was switched dark with its key."
+msgstr ""
+
+msgid "Close"
+msgstr ""
+
+msgid "Could not change keymap. Check that files exist and see log file for details."
+msgstr ""
+
+msgid "Delay of the first jump from live TV into the time shift"
+msgstr ""
+
+msgid "Disable preload for IPTV"
+msgstr ""
+
+msgid "Do not open the stream of the next channel in advance."
+msgstr ""
+
+msgid "Do nothing"
+msgstr ""
+
+msgid "EMC parental control"
+msgstr ""
+
+msgid "Enable SpecialJump 2 on P+/P-"
+msgstr ""
+
+msgid "Enable SpecialJump debug output in normal logfile"
+msgstr ""
+
+msgid "Enable SpecialJump plugin*"
+msgstr ""
+
+msgid "Enable predictive fast zap mode"
+msgstr ""
+
+msgid "Enable zap speed measurement"
+msgstr ""
+
+msgid "Enter PIN to show EMC hidden dirs"
+msgstr ""
+
+msgid "Enter the PIN for hidden directories of EMC"
+msgstr ""
+
+msgid "Fast manual skipping of commercials, and more..."
+msgstr ""
+
+msgid "Fast zap keeps a tuner busy. After this time without zapping the tuner is free for other functions until the next zap."
+msgstr ""
+
+msgid "For a key press while the infobox is not shown."
+msgstr ""
+
+msgid "For key presses while the infobox is shown."
+msgstr ""
+
+msgid "Forum"
+msgstr ""
+
+#, python-format
+msgid "Hard disk %s: %s"
+msgstr ""
+
+msgid "INFO"
+msgstr ""
+
+#, python-format
+msgid "Jump or number zap, key %d"
+msgstr ""
+
+msgid "Jump to next mark"
+msgstr ""
+
+msgid "Jump to previous mark"
+msgstr ""
+
+msgid "Keys for the functions of the plugin. 'keymap_FastZap_only.xml' does not change any key. For your own keys copy a keymap to keymap_user.xml, see keymap_instructions.txt in the directory of the plugin. Every other file keymap_*.xml in this directory can be selected too."
+msgstr ""
+
+msgid "Live TV is IPTV"
+msgstr ""
+
+#, python-format
+msgid "Live TV: %s, tuner %s"
+msgstr ""
+
+msgid "Local keymap file"
+msgstr ""
+
+msgid "Measure the time until the picture of the new channel is shown. Some boxes do not report this."
+msgstr ""
+
+msgid "Method of fast zap"
+msgstr ""
+
+msgid "Move down a screen"
+msgstr ""
+
+msgid "Move up a screen"
+msgstr ""
+
+msgid "Mute after SpecialJump"
+msgstr ""
+
+msgid "Mute after programmable jump"
+msgstr ""
+
+msgid "Needs one more free tuner. Fast in both directions, also after changing the direction."
+msgstr ""
+
+msgid "No"
+msgstr "Nee"
+
+#, python-format
+msgid "Number zap, key %d"
+msgstr ""
+
+msgid "OK: play, without the event view"
+msgstr ""
+
+#, python-format
+msgid "Other active recordings: %d"
+msgstr ""
+
+msgid "P+/P- jump while the infobar is shown."
+msgstr ""
+
+msgid "P+: combined play and zap function"
+msgstr ""
+
+msgid "P-: combined pause and zap function"
+msgstr ""
+
+msgid "PGS file"
+msgstr ""
+
+msgid "Picture in Picture (debug only)"
+msgstr ""
+
+msgid "Picture in Picture, hidden (not recommended)"
+msgstr ""
+
+msgid "Preload the previous channel too"
+msgstr ""
+
+#, python-format
+msgid "Programmable jump %d"
+msgstr ""
+
+msgid "Programmable jump 1"
+msgstr ""
+
+msgid "Programmable jump 1 action"
+msgstr ""
+
+msgid "Programmable jump 2"
+msgstr ""
+
+msgid "Programmable jump 2 action"
+msgstr ""
+
+msgid "Programmable jump 3"
+msgstr ""
+
+msgid "Programmable jump 3 action"
+msgstr ""
+
+msgid "Programmable jump 4"
+msgstr ""
+
+msgid "Programmable jump 4 action"
+msgstr ""
+
+msgid "Programmable jump 5"
+msgstr ""
+
+msgid "Programmable jump 5 action"
+msgstr ""
+
+msgid "Programmable jump 6"
+msgstr ""
+
+msgid "Programmable jump 6 action"
+msgstr ""
+
+msgid "Programmable jump 7"
+msgstr ""
+
+msgid "Programmable jump 7 action"
+msgstr ""
+
+msgid "Programmable jump 8"
+msgstr ""
+
+msgid "Programmable jump 8 action"
+msgstr ""
+
+msgid "Protect large timeshift buffer in live TV (P+ required twice)"
+msgstr ""
+
+msgid "Protect large timeshift buffer in live TV (P- required twice)"
+msgstr ""
+
+msgid "Protect timeshift buffer only in cinema mode"
+msgstr ""
+
+#, python-format
+msgid "Recording: %s (%s), tuner %s"
+msgstr ""
+
+msgid "Release the tuner after"
+msgstr ""
+
+msgid "SRT file"
+msgstr ""
+
+msgid "SSA file"
+msgstr ""
+
+msgid "Set to 'no' when the infobar of SpecialJump is used, it would be covered."
+msgstr ""
+
+msgid "Show SpecialJump infobar (set to 'yes')"
+msgstr ""
+
+msgid "Show infobar when jumping to a mark"
+msgstr ""
+
+msgid "Show tuner and video information"
+msgstr ""
+
+msgid "Small SpecialJump: start at initial value no."
+msgstr ""
+
+msgid "Some boxes need a moment after the time shift was activated. Increase the value if the first jump back has no effect."
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
+msgid "Special jump 0 (initial value)"
+msgstr ""
+
+msgid "Special jump 0 on P+/P- (initial value)"
+msgstr ""
+
+msgid "Special jump 1 after 1st direction change"
+msgstr ""
+
+msgid "Special jump 1 on P+/P- after 1st direction change"
+msgstr ""
+
+msgid "Special jump 2 (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 2 on P+/P- (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 3 (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 3 on P+/P- (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 4 (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 4 on P+/P- (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 5 (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 5 on P+/P- (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 6 (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 6 on P+/P- (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 7 (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 7 on P+/P- (subsequent jump)"
+msgstr ""
+
+msgid "Special jump timeout"
+msgstr ""
+
+msgid "Special thanks to"
+msgstr ""
+
+msgid "SpecialJump Configuration"
+msgstr "SpecialJump Configuratie"
+
+msgid "SpecialJump backwards"
+msgstr ""
+
+msgid "SpecialJump backwards small"
+msgstr ""
+
+msgid "SpecialJump entry in main menu*"
+msgstr ""
+
+msgid "SpecialJump forwards"
+msgstr ""
+
+msgid "SpecialJump forwards small"
+msgstr ""
+
+msgid "SpecialJump infobar position, overwrite skin settings"
+msgstr ""
+
+msgid "SpecialJump infobar x position"
+msgstr ""
+
+msgid "SpecialJump infobar y position"
+msgstr ""
+
+msgid "Start teletext"
+msgstr ""
+
+msgid "Stop time shift / show movies"
+msgstr ""
+
+msgid "Subtitle infobox anchor"
+msgstr ""
+
+msgid "Subtitle infobox x position"
+msgstr ""
+
+msgid "Subtitle infobox y position"
+msgstr ""
+
+msgid "Subtitle order, key pressed once"
+msgstr ""
+
+msgid "Subtitle order, key pressed several times"
+msgstr ""
+
+msgid "Subtitle toggle infobox timeout"
+msgstr ""
+
+msgid "Subtitle toggle infobox verbosity"
+msgstr ""
+
+msgid "Switch the whole plugin on or off."
+msgstr ""
+
+msgid "The keys for small jumps start with this distance of the list."
+msgstr ""
+
+#, python-format
+msgid "The plugin '%s' is not installed."
+msgstr ""
+
+msgid "Timeshift: 'long OK' & zap"
+msgstr ""
+
+msgid "Timeshift: 2x P+/P- = zap"
+msgstr ""
+
+msgid "Timeshift: wait, then zap"
+msgstr ""
+
+msgid "Toggle LCD brightness"
+msgstr ""
+
+msgid "Toggle audio track"
+msgstr ""
+
+msgid "Toggle mark"
+msgstr ""
+
+msgid "Toggle mark in"
+msgstr ""
+
+msgid "Toggle mark out"
+msgstr ""
+
+msgid "Toggle subtitle track"
+msgstr ""
+
+msgid "Toggle subtitle track, skip teletext"
+msgstr ""
+
+msgid "Tune the next channel in advance on a free tuner, so that zapping with P+/P- is faster. Not used while Fast Channel Change of the box is active."
+msgstr ""
+
+#, python-format
+msgid "Tuners available for SpecialJump: %d"
+msgstr ""
+
+#, python-format
+msgid "Tuners installed: %d"
+msgstr ""
+
+#, python-format
+msgid "Tuners used by other recordings: %d"
+msgstr ""
+
+msgid "Turn LCD on again on event change"
+msgstr ""
+
+msgid "Use 'fake recording'. Nothing is written to the disk."
+msgstr ""
+
+msgid "Use the position of these settings, even if the skin has its own one."
+msgstr ""
+
+msgid "Useful if the remote control changes the volume of the TV and not the one of the box."
+msgstr ""
+
+msgid "VOB file"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "Video content:"
+msgstr ""
+
+msgid "Volume for (nearly) muting after a jump"
+msgstr ""
+
+msgid "Volume for TV and recorded TV (.ts files)"
+msgstr ""
+
+msgid "Volume for non .ts videos, audio track 1"
+msgstr ""
+
+msgid "Volume for non .ts videos, audio track 2"
+msgstr ""
+
+msgid "Volume for non .ts videos, audio track 3"
+msgstr ""
+
+msgid "Volume for non .ts videos, audio track 4"
+msgstr ""
+
+msgid "Volume infobox timeout"
+msgstr ""
+
+msgid "Volume infobox verbosity"
+msgstr ""
+
+msgid "Volume infobox x position"
+msgstr ""
+
+msgid "Volume infobox y position"
+msgstr ""
+
+msgid "What is shown after every zap."
+msgstr ""
+
+msgid "Yes"
+msgstr "JA"
+
+msgid "Zap from timeshift by pressing P+/P- twice within"
+msgstr ""
+
+msgid "Zap from timeshift, warning message duration"
+msgstr ""
+
+msgid "Zap from timeshift, warning message x position"
+msgstr ""
+
+msgid "Zap from timeshift, warning message y position"
+msgstr ""
+
+msgid "Zap speed infobox anchor"
+msgstr ""
+
+msgid "Zap speed infobox timeout"
+msgstr ""
+
+msgid "Zap speed infobox verbosity"
+msgstr ""
+
+msgid "Zap speed infobox x position"
+msgstr ""
+
+msgid "Zap speed infobox y position"
+msgstr ""
+
+msgid "Zap speed limit"
+msgstr ""
+
+msgid "Zap speed measurement timeout (zap error) [ms]"
+msgstr ""
+
+msgid "Zaps on its own and compares the zap times. Only for tests."
+msgstr ""
+
+msgid "[OSD settings] Show infobar on skip"
+msgstr ""
+
+msgid "[Timeshift settings] Show timeshift infobar"
+msgstr ""
+
+msgid "[from AV menu] Audio auto volume level"
+msgstr ""
+
+msgid "__ Fast zapping __"
+msgstr ""
+
+msgid "__ Fixed audio volumes (when remove controls TV volume) __"
+msgstr ""
+
+msgid "__ General settings __"
+msgstr "__ Algemene instellingen __"
+
+msgid "__ Infobar settings __"
+msgstr "__ Infobalk instellingen __"
+
+msgid "__ Keymap selection __"
+msgstr ""
+
+msgid "__ Programmable jumps using up to 8 keys __"
+msgstr ""
+
+msgid "__ Special jump (fast manual skipping of commercials using 2 keys) __"
+msgstr ""
+
+msgid "__ Special jump 2 (on the multi functional P+/P- keys) __"
+msgstr ""
+
+msgid "__ Subtitle and audio toggling with a single key each __"
+msgstr ""
+
+msgid "__ Toggle LCD brightness by key __"
+msgstr ""
+
+msgid "__ Zap (dual function P+/P- and play/pause) __"
+msgstr ""
+
+#, python-format
+msgid "activate subtitle track %d"
+msgstr ""
+
+msgid "active"
+msgstr ""
+
+msgid "bottom"
+msgstr "Onderaan"
+
+#, python-format
+msgid "change to audio track %d"
+msgstr ""
+
+msgid "default"
+msgstr "Standaard"
+
+msgid "do nothing"
+msgstr "Doe niets"
+
+msgid "embedded"
+msgstr ""
+
+msgid "fake recording"
+msgstr "Nep opname"
+
+msgid "fast"
+msgstr ""
+
+msgid "full statistics"
+msgstr ""
+
+msgid "hide"
+msgstr "Verberg"
+
+#, python-format
+msgid "jump %s"
+msgstr ""
+
+msgid "just zap"
+msgstr ""
+
+msgid "just zap, stop at error"
+msgstr ""
+
+msgid "miss"
+msgstr ""
+
+msgid "never"
+msgstr ""
+
+msgid "never zap"
+msgstr ""
+
+msgid "no change"
+msgstr "Geen wijziging"
+
+msgid "no delay"
+msgstr ""
+
+msgid "no infobox"
+msgstr "Geen infobox"
+
+msgid "no limit"
+msgstr "Geen Limiet"
+
+msgid "no message"
+msgstr "Geen bericht"
+
+msgid "no mute"
+msgstr ""
+
+msgid "no protection, always zap"
+msgstr ""
+
+msgid "none"
+msgstr ""
+
+msgid "none, the plugin is switched off"
+msgstr ""
+
+msgid "off"
+msgstr ""
+
+msgid "on-off-on-off"
+msgstr ""
+
+msgid "one line per track"
+msgstr ""
+
+msgid "random"
+msgstr "Willekeurig"
+
+msgid "random, stop at error"
+msgstr "Willekeurig, stop bij fout"
+
+msgid "show"
+msgstr "Toon"
+
+msgid "single line"
+msgstr ""
+
+msgid "sleeping"
+msgstr ""
+
+msgid "teletext"
+msgstr ""
+
+msgid "toggle in"
+msgstr ""
+
+msgid "toggle out"
+msgstr ""
+
+msgid "top"
+msgstr "Bovenaan"
+
+msgid "total"
+msgstr ""
+
+msgid "undef."
+msgstr ""
+
+msgid "unknown"
+msgstr ""
+
+msgid "unknown service"
+msgstr ""
+
+msgid "volume"
+msgstr ""

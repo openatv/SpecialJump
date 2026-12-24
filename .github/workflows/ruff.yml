@@ -1,0 +1,12 @@
+name: Ruff Linter
+
+on:
+  push:
+    branches: [python3]
+  pull_request:
+
+jobs:
+  lint:
+    uses: oe-alliance-plugins/.github/.github/workflows/ruff.yml@main
+    with:
+      path: .

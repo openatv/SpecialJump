@@ -23,6 +23,9 @@ Bau Deine eigene keymap:
 		<key id="KEY_BLUE"        mapto="specialjump_toggleSubtitleTrack"    flags="b" />
 		<key id="KEY_CHANNELDOWN" mapto="specialjump_channelDown"            flags="m" />
 		<key id="KEY_CHANNELUP"   mapto="specialjump_channelUp"              flags="m" />
+		<!-- enigma2 zaps when the key is released -->
+		<key id="KEY_CHANNELDOWN" mapto="specialjump_doNothing"              flags="bl" />
+		<key id="KEY_CHANNELUP"   mapto="specialjump_doNothing"              flags="bl" />
 	</map>
 	<!--=================================================================================-->
 	<map context="SpecialJumpMoviePlayerActions">

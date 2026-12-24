@@ -1,0 +1,135 @@
+<setupxml>
+	<setup key="specialjump" title="SpecialJump Configuration">
+		<item level="0" text="__ General settings __">config.plugins.SpecialJump.showSettingsGeneral</item>
+		<if conditional="config.plugins.SpecialJump.showSettingsGeneral.value == 'show'">
+			<item level="0" text="Enable SpecialJump plugin*" description="Switch the whole plugin on or off.">config.plugins.SpecialJump.enable</item>
+			<item level="0" text="SpecialJump entry in main menu*">config.plugins.SpecialJump.mainmenu</item>
+			<item level="0" text="Enable SpecialJump debug output in normal logfile">config.plugins.SpecialJump.debugEnable</item>
+		</if>
+		<item level="0" text="__ Keymap selection __">config.plugins.SpecialJump.showSettingsKeymap</item>
+		<if conditional="config.plugins.SpecialJump.showSettingsKeymap.value == 'show'">
+			<item level="0" text="Local keymap file" description="Keys for the functions of the plugin. 'keymap_FastZap_only.xml' does not change any key. For your own keys copy a keymap to keymap_user.xml, see keymap_instructions.txt in the directory of the plugin. Every other file keymap_*.xml in this directory can be selected too.">config.plugins.SpecialJump.keymapFile</item>
+		</if>
+		<item level="0" text="__ Fast zapping __">config.plugins.SpecialJump.showSettingsFastZap</item>
+		<if conditional="config.plugins.SpecialJump.showSettingsFastZap.value == 'show'">
+			<item level="0" text="Enable predictive fast zap mode" description="Tune the next channel in advance on a free tuner, so that zapping with P+/P- is faster. Not used while Fast Channel Change of the box is active.">config.plugins.SpecialJump.fastZapEnable</item>
+			<item level="0" text="Method of fast zap" description="Use 'fake recording'. Nothing is written to the disk.">config.plugins.SpecialJump.fastZapMethod</item>
+			<item level="0" text="Preload the previous channel too" description="Needs one more free tuner. Fast in both directions, also after changing the direction.">config.plugins.SpecialJump.fastZapBothDirections</item>
+			<item level="0" text="Release the tuner after" description="Fast zap keeps a tuner busy. After this time without zapping the tuner is free for other functions until the next zap.">config.plugins.SpecialJump.fastZapRelease_ms</item>
+			<item level="0" text="Auto-zap benchmark mode (debug only, random hit/miss/off)" description="Zaps on its own and compares the zap times. Only for tests.">config.plugins.SpecialJump.fastZapBenchmarkMode</item>
+			<item level="0" text="Also preload next channel if it is on the same transponder (recommended)">config.plugins.SpecialJump.preloadIfSameTSID</item>
+			<item level="0" text="Disable preload for IPTV" description="Do not open the stream of the next channel in advance.">config.plugins.SpecialJump.disablePreloadIPTV</item>
+			<item level="0" text="Enable zap speed measurement" description="Measure the time until the picture of the new channel is shown. Some boxes do not report this.">config.plugins.SpecialJump.zapspeed_enable</item>
+			<item level="0" text="Zap speed infobox verbosity" description="What is shown after every zap.">config.plugins.SpecialJump.zapspeedVerbosity</item>
+			<item level="0" text="Zap speed infobox timeout">config.plugins.SpecialJump.zapspeedTimeout_ms</item>
+			<item level="0" text="Zap speed infobox x position">config.plugins.SpecialJump.zapspeed_x</item>
+			<item level="0" text="Zap speed infobox y position">config.plugins.SpecialJump.zapspeed_y</item>
+			<item level="0" text="Zap speed infobox anchor">config.plugins.SpecialJump.zapspeed_anchor</item>
+			<item level="0" text="Zap speed measurement timeout (zap error) [ms]">config.plugins.SpecialJump.zapspeedMeasureTimeout_ms</item>
+			<item level="0" text="Auto-zap benchmark mode time between zaps [ms]">config.plugins.SpecialJump.fastZapBenchmarkTime_ms</item>
+		</if>
+		<item level="0" text="__ Infobar settings __">config.plugins.SpecialJump.showSettingsInfobar</item>
+		<if conditional="config.plugins.SpecialJump.showSettingsInfobar.value == 'show'">
+			<item level="0" text="[OSD settings] Show infobar on skip" description="Set to 'no' when the infobar of SpecialJump is used, it would be covered.">config.usage.show_infobar_on_skip</item>
+			<item level="0" text="[Timeshift settings] Show timeshift infobar">config.timeshift.showInfoBar</item>
+			<item level="0" text="Show SpecialJump infobar (set to 'yes')">config.plugins.SpecialJump.show_infobar</item>
+			<item level="0" text="Show infobar when jumping to a mark" description="'default' uses the setting for skips.">config.plugins.SpecialJump.show_infobar_on_jumpPreviousNextMark</item>
+		</if>
+		<item level="0" text="__ Special jump (fast manual skipping of commercials using 2 keys) __">config.plugins.SpecialJump.showSettingsSpecialJump</item>
+		<if conditional="config.plugins.SpecialJump.showSettingsSpecialJump.value == 'show'">
+			<item level="0" text="Special jump 0 (initial value)">config.plugins.SpecialJump.specialJump0</item>
+			<item level="0" text="Special jump 1 after 1st direction change">config.plugins.SpecialJump.specialJump1</item>
+			<item level="0" text="Special jump 2 (subsequent jump)">config.plugins.SpecialJump.specialJump2</item>
+			<item level="0" text="Special jump 3 (subsequent jump)">config.plugins.SpecialJump.specialJump3</item>
+			<item level="0" text="Special jump 4 (subsequent jump)">config.plugins.SpecialJump.specialJump4</item>
+			<item level="0" text="Special jump 5 (subsequent jump)">config.plugins.SpecialJump.specialJump5</item>
+			<item level="0" text="Special jump 6 (subsequent jump)">config.plugins.SpecialJump.specialJump6</item>
+			<item level="0" text="Special jump 7 (subsequent jump)">config.plugins.SpecialJump.specialJump7</item>
+			<item level="0" text="Special jump timeout">config.plugins.SpecialJump.specialJumpTimeout_ms</item>
+			<item level="0" text="Mute after SpecialJump">config.plugins.SpecialJump.specialJumpMuteTime_ms</item>
+			<item level="0" text="Delay of the first jump from live TV into the time shift" description="Some boxes need a moment after the time shift was activated. Increase the value if the first jump back has no effect.">config.plugins.SpecialJump.timeshiftSettle_ms</item>
+			<item level="0" text="Small SpecialJump: start at initial value no." description="The keys for small jumps start with this distance of the list.">config.plugins.SpecialJump.smallSpecialJumpStart</item>
+			<item level="0" text="SpecialJump infobar x position">config.plugins.SpecialJump.bar_x</item>
+			<item level="0" text="SpecialJump infobar y position">config.plugins.SpecialJump.bar_y</item>
+			<item level="0" text="SpecialJump infobar position, overwrite skin settings" description="Use the position of these settings, even if the skin has its own one.">config.plugins.SpecialJump.bar_pos_overwrite_skin</item>
+		</if>
+		<item level="0" text="__ Special jump 2 (on the multi functional P+/P- keys) __">config.plugins.SpecialJump.showSettingsSpecialJump2</item>
+		<if conditional="config.plugins.SpecialJump.showSettingsSpecialJump2.value == 'show'">
+			<item level="0" text="Special jump 0 on P+/P- (initial value)">config.plugins.SpecialJump.specialJump2_0</item>
+			<item level="0" text="Special jump 1 on P+/P- after 1st direction change">config.plugins.SpecialJump.specialJump2_1</item>
+			<item level="0" text="Special jump 2 on P+/P- (subsequent jump)">config.plugins.SpecialJump.specialJump2_2</item>
+			<item level="0" text="Special jump 3 on P+/P- (subsequent jump)">config.plugins.SpecialJump.specialJump2_3</item>
+			<item level="0" text="Special jump 4 on P+/P- (subsequent jump)">config.plugins.SpecialJump.specialJump2_4</item>
+			<item level="0" text="Special jump 5 on P+/P- (subsequent jump)">config.plugins.SpecialJump.specialJump2_5</item>
+			<item level="0" text="Special jump 6 on P+/P- (subsequent jump)">config.plugins.SpecialJump.specialJump2_6</item>
+			<item level="0" text="Special jump 7 on P+/P- (subsequent jump)">config.plugins.SpecialJump.specialJump2_7</item>
+			<item level="0" text="Enable SpecialJump 2 on P+/P-" description="P+/P- jump while the infobar is shown.">config.plugins.SpecialJump.EnableSpecialJump2</item>
+			<item level="0" text="After stopping timeshift by 'long OK', allow zapping for">config.plugins.SpecialJump.zapAfterTSstopTime_ms</item>
+			<item level="0" text="After jumping from timeshift to live TV, block zapping for">config.plugins.SpecialJump.blockZapAfterTSliveTime_ms</item>
+		</if>
+		<item level="0" text="__ Programmable jumps using up to 8 keys __">config.plugins.SpecialJump.showSettingsFixedJump</item>
+		<if conditional="config.plugins.SpecialJump.showSettingsFixedJump.value == 'show'">
+			<item level="0" text="Programmable jump 1">config.plugins.SpecialJump.jump1</item>
+			<item level="0" text="Programmable jump 1 action">config.plugins.SpecialJump.jump1action</item>
+			<item level="0" text="Programmable jump 2">config.plugins.SpecialJump.jump2</item>
+			<item level="0" text="Programmable jump 2 action">config.plugins.SpecialJump.jump2action</item>
+			<item level="0" text="Programmable jump 3">config.plugins.SpecialJump.jump3</item>
+			<item level="0" text="Programmable jump 3 action">config.plugins.SpecialJump.jump3action</item>
+			<item level="0" text="Programmable jump 4">config.plugins.SpecialJump.jump4</item>
+			<item level="0" text="Programmable jump 4 action">config.plugins.SpecialJump.jump4action</item>
+			<item level="0" text="Programmable jump 5">config.plugins.SpecialJump.jump5</item>
+			<item level="0" text="Programmable jump 5 action">config.plugins.SpecialJump.jump5action</item>
+			<item level="0" text="Programmable jump 6">config.plugins.SpecialJump.jump6</item>
+			<item level="0" text="Programmable jump 6 action">config.plugins.SpecialJump.jump6action</item>
+			<item level="0" text="Programmable jump 7">config.plugins.SpecialJump.jump7</item>
+			<item level="0" text="Programmable jump 7 action">config.plugins.SpecialJump.jump7action</item>
+			<item level="0" text="Programmable jump 8">config.plugins.SpecialJump.jump8</item>
+			<item level="0" text="Programmable jump 8 action">config.plugins.SpecialJump.jump8action</item>
+			<item level="0" text="Mute after programmable jump">config.plugins.SpecialJump.jumpMuteTime_ms</item>
+		</if>
+		<item level="0" text="__ Zap (dual function P+/P- and play/pause) __">config.plugins.SpecialJump.showSettingsDualZap</item>
+		<if conditional="config.plugins.SpecialJump.showSettingsDualZap.value == 'show'">
+			<item level="0" text="Zap speed limit">config.plugins.SpecialJump.zapSpeedLimit_ms</item>
+			<item level="0" text="Zap from timeshift by pressing P+/P- twice within">config.plugins.SpecialJump.zapFromTimeshiftTime_ms</item>
+			<item level="0" text="Zap from timeshift, warning message duration">config.plugins.SpecialJump.zapFromTimeshiftMessageTime_ms</item>
+			<item level="0" text="Zap from timeshift, warning message x position">config.plugins.SpecialJump.zap_x</item>
+			<item level="0" text="Zap from timeshift, warning message y position">config.plugins.SpecialJump.zap_y</item>
+			<item level="0" text="Protect large timeshift buffer in live TV (P+ required twice)">config.plugins.SpecialJump.zapP_ProtectTimeshiftBuffer_ms</item>
+			<item level="0" text="Protect large timeshift buffer in live TV (P- required twice)">config.plugins.SpecialJump.zapM_ProtectTimeshiftBuffer_ms</item>
+			<item level="0" text="Protect timeshift buffer only in cinema mode" description="Cinema mode: the LCD was switched dark with its key.">config.plugins.SpecialJump.zap_ProtectOnlyWhenBlanked</item>
+		</if>
+		<item level="0" text="__ Subtitle and audio toggling with a single key each __">config.plugins.SpecialJump.showSettingsSubsAudio</item>
+		<if conditional="config.plugins.SpecialJump.showSettingsSubsAudio.value == 'show'">
+			<item level="0" text="Subtitle order, key pressed once" description="For a key press while the infobox is not shown.">config.plugins.SpecialJump.subToggleMode_single</item>
+			<item level="0" text="Subtitle order, key pressed several times" description="For key presses while the infobox is shown.">config.plugins.SpecialJump.subToggleMode_multi</item>
+			<item level="0" text="Subtitle toggle infobox timeout">config.plugins.SpecialJump.subToggleTimeout_ms</item>
+			<item level="0" text="Subtitle toggle infobox verbosity">config.plugins.SpecialJump.subToggleVerbosity</item>
+			<item level="0" text="Subtitle infobox x position">config.plugins.SpecialJump.subs_x</item>
+			<item level="0" text="Subtitle infobox y position">config.plugins.SpecialJump.subs_y</item>
+			<item level="0" text="Subtitle infobox anchor">config.plugins.SpecialJump.subs_anchor</item>
+			<item level="0" text="Audio toggle infobox timeout">config.plugins.SpecialJump.audioToggleTimeout_ms</item>
+			<item level="0" text="Audio toggle infobox verbosity">config.plugins.SpecialJump.audioToggleVerbosity</item>
+			<item level="0" text="Audio toggle infobox x position">config.plugins.SpecialJump.audio_x</item>
+			<item level="0" text="Audio toggle infobox y position">config.plugins.SpecialJump.audio_y</item>
+			<item level="0" text="Audio toggle infobox anchor">config.plugins.SpecialJump.audio_anchor</item>
+		</if>
+		<item level="0" text="__ Fixed audio volumes (when remove controls TV volume) __">config.plugins.SpecialJump.showSettingsAudioVolumes</item>
+		<if conditional="config.plugins.SpecialJump.showSettingsAudioVolumes.value == 'show'">
+			<item level="0" text="Volume for TV and recorded TV (.ts files)" description="Useful if the remote control changes the volume of the TV and not the one of the box.">config.plugins.SpecialJump.audioVolumeTVorTSvideo</item>
+			<item level="0" text="Volume for non .ts videos, audio track 1">config.plugins.SpecialJump.audioVolumeNonTSVideoTrack1</item>
+			<item level="0" text="Volume for non .ts videos, audio track 2">config.plugins.SpecialJump.audioVolumeNonTSVideoTrack2</item>
+			<item level="0" text="Volume for non .ts videos, audio track 3">config.plugins.SpecialJump.audioVolumeNonTSVideoTrack3</item>
+			<item level="0" text="Volume for non .ts videos, audio track 4">config.plugins.SpecialJump.audioVolumeNonTSVideoTrack4</item>
+			<item level="0" text="Volume for (nearly) muting after a jump">config.plugins.SpecialJump.audioVolumeMuteDuringJump</item>
+			<item level="0" text="Volume infobox timeout">config.plugins.SpecialJump.audioVolumeTimeout_ms</item>
+			<item level="0" text="Volume infobox x position">config.plugins.SpecialJump.audioVolume_x</item>
+			<item level="0" text="Volume infobox y position">config.plugins.SpecialJump.audioVolume_y</item>
+			<item level="0" text="Volume infobox verbosity">config.plugins.SpecialJump.audioVolumeVerbosity</item>
+			<item level="0" text="[from AV menu] Audio auto volume level">config.av.autovolume</item>
+		</if>
+		<item level="0" text="__ Toggle LCD brightness by key __">config.plugins.SpecialJump.showSettingsLCDBrightness</item>
+		<if conditional="config.plugins.SpecialJump.showSettingsLCDBrightness.value == 'show'">
+			<item level="0" text="Turn LCD on again on event change">config.plugins.SpecialJump.LCDonOnEventChange</item>
+		</if>
+	</setup>
+</setupxml>
