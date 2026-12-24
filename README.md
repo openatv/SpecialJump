@@ -141,21 +141,10 @@ Status:
 - Statt die SpecialJumpInfoBar in jeder Skin individuell zu skinnen, könnte es sinnvoller sein, die einzig neue Information (SJJumpTime) in die vorhandenen Infobars "einzublenden".
 
 
-Build (das macht nur der Autor):
---------------------------------
-
-> cd /tmp; chmod 755 /usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/ipkg-build ; /usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/ipkg-build
-
 Installation:
 -------------
 
 Das Plugin ist auf dem normalen openATV Feed verfügbar.
-
-Alternative manuelle Installation:
-
-> cd /tmp  
-> opkg install /tmp/enigma2-plugin-extensions-specialjump\_0.7-20140502-r0\_mips32el.ipk  
-> reboot
 
 FAQ:
 ----
@@ -166,13 +155,15 @@ FAQ:
 2. Warum kann die Tastenbelegung nicht im Konfigurationsmenü des Plugins eingestellt werden?  
       Es gibt Plugins, die diesen Komfort für wenige Tasten bieten, z.B. Multiquickbutton. Ein Plugin, das viele Tasten auf diese Weise verwaltet, wird aber schnell groß, langsam und inkompatibel mit anderen Plugins.  
       Unter /usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/keymap_instructions.txt befindet sich eine Anleitung, die beschreibt, wie man eigene Keymaps erstellen kann, und im gleichen Verzeichnis stehen einige vordefinierte Keymaps bereit, die im Konfigurationsmenü von SpecialJump ausgewählt werden können.  
-      Ich empfehle, die benötigten Funktionen in die /usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/keymap_user.xml einzutragen, dann bleiben die Änderungen nach einem Update von SpecialJump erhalten.  
+      Ich empfehle, die benötigten Funktionen in die /usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/keymap_user.xml einzutragen.  
+      Wichtig: Ein Update von SpecialJump ersetzt diese Datei. Vorher eine Kopie an einem anderen Ort ablegen (z.B. unter /etc/enigma2) und nach dem Update zurückkopieren.  
+      Jede andere Datei keymap\_\*.xml im Verzeichnis des Plugins erscheint nach einem Neustart der GUI ebenfalls in der Auswahl.  
       Tipp: Unerwünschte Doppel-Aktionen können entstehen, wenn z.B. die gewünschte neue Tastenfunktion beim Drücken (flags="m") und die bisherige Tastenfunktion beim Loslassen (flags="b") ausgelöst wird.  
       In diesem Fall kann die bisherige Tastenfunktion durch den folgenden Eintrag "ausgeschaltet" werden:  
       `<key id="KEY_XXXX"   mapto="specialjump_doNothing"   flags="b" />`
 
 3. Und warum wird in dieses Anleitung nicht die default-Tastenbelegung beschrieben?  
-      SpecialJump ist in dieser Hinsicht kein "ready to use"-Plugin. Ich möchte die User motivieren, selbst in die lokale keymap.xml zu gucken und sie an die eigenen Bedürfnisse anzupassen. Meine private Version der keymap ist im gleichen Verzeichnis abgelegt, die enthält aber mehr, als die meisen User brauchen, und sie erfordert ein paar Änderungen der globalen keymap, das ist darin beschrieben.
+      SpecialJump ist in dieser Hinsicht kein "ready to use"-Plugin. Ich möchte die User motivieren, selbst in die Keymaps zu gucken und sie an die eigenen Bedürfnisse anzupassen. Meine private Version der keymap ist im gleichen Verzeichnis abgelegt, die enthält aber mehr, als die meisen User brauchen, und sie erfordert ein paar Änderungen der globalen keymap, das ist darin beschrieben.
 
 4. Wozu dient das "Zap speed limit"?  
       Die Begrenzung der Zap-Geschwindigkeit macht nur Sinn, wenn die keymap.xml so eingestellt ist, dass ein langer Tastendruck auf P+ bzw. P- zum fortlaufenden Kanalwechsel führt:  
@@ -194,8 +185,9 @@ FAQ:
       An den Dateigrenzen (SOF, EOF) können Sprünge aber evtl. nicht voll ausgeführt werden. In diesem Fall wird die gewollte, nicht die tatsächliche Sprungdistanz weiter aufsummiert, ebenso bei nicht ausgeführten Sprüngen nach vorn beim live-TV.
 
 7. Wie kann ich die SpecialJump-Infobar skinnen?  
-      Die Skins aller Screens sind in plugin.py eingebettet, können aber durch Einträge in anderen skins, z.B. der skin\_user.xml, überschrieben werden.  
-      Ein Template dafür, das auch die richtigen Screen-Namen enthält, liegt unter /usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/skin.xml - Diese Datei wird aber an dieser Stelle nicht verwendet und dient nur als Vorlage für Zusätze zur eigenen skin\_user.xml.
+      Die Skins aller Screens sind in screens.py eingebettet und passen sich an HD, FHD und WQHD an. Sie können durch Einträge in anderen Skins, z.B. der skin\_user.xml, überschrieben werden:  
+      SpecialJump\_SpecialJumpInfoBar, SpecialJump\_SpecialJumpInfoBarCuts, SpecialJump\_ZapMessage, SpecialJump\_AudioSubsInfobox\_Audio, \_Subs, \_Volume und \_Zapspeed.  
+      Ein Screen mit position="666,333" wird an die Position verschoben, die in den Einstellungen des Plugins steht. Die Einstellungen selbst verwenden den Setup-Screen des Skins.
 
 8. Wie lassen sich die Farbtasten mit den neuen Funktionen belegen?  
       Hierzu ist es erforderlich, die Normalbelegung der Farbtasten zu deaktivieren:  

@@ -1,689 +1,754 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the SpecialJump package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
 msgid ""
 msgstr ""
-"Project-Id-Version: \n"
-"POT-Creation-Date: 2017-06-08 10:41+0200\n"
-"Last-Translator: \n"
-"Language-Team: \n"
+"Project-Id-Version: SpecialJump\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 16:15+0100\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
 "Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Poedit 2.0.2\n"
-"X-Poedit-Basepath: ../../../../../../../..\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Poedit-SearchPath-0: .\n"
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:96
-msgid "do nothing"
+#, python-format
+msgid "%s zap t="
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:96
-msgid "change to audio track 1"
+msgid "'default' uses the setting for skips."
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:96
-msgid "change to audio track 2"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:96
-msgid "change to audio track 3"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:96
-msgid "change to audio track 4"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:96
-msgid "activate subtitle track 1"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:96
-msgid "activate subtitle track 2"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:96
-msgid "activate subtitle track 3"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:96
-msgid "activate subtitle track 4"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:97
-msgid "no change"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:100
-msgid "no protection, always zap"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:101
-msgid "no limit"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:115
-msgid "Yes"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:115
-msgid "default"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:178
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:179
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:180
-msgid "top"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:178
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:179
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:180
-msgid "bottom"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:182
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:183
-msgid "no mute"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:185
-msgid "never zap"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:188
-msgid "no message"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:192
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:193
 msgid "1-2-n-off-1-2-n-off"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:192
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:193
-msgid "on-off-on-off"
+msgid "ASS file"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:195
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:196
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:197
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:198
-msgid "no infobox"
+msgid "About SpecialJump"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:195
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:196
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:197
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:198
-msgid "single line"
+msgid "Active keymap"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:195
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:196
-msgid "one line per track"
+#, python-format
+msgid "Active recordings: %d"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:198
-msgid "full statistics"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:218
-msgid "random"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:218
-msgid "random, stop at error"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:218
-msgid "No"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:218
-msgid "just zap"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:218
-msgid "just zap, stop at error"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:220
-msgid "Picture in Picture (debug only)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:220
-msgid "Picture in Picture, hidden (not recommended)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:220
-msgid "fake recording"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:224
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:225
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:226
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:227
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:228
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:229
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:230
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:231
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:232
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:233
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:234
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:235
-msgid "show"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:224
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:225
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:226
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:227
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:228
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:229
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:230
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:231
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:232
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:233
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:234
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:235
-msgid "hide"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:316
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:317
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:319
-msgid "Fast manual skipping of commercials, and more..."
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:935
-msgid "SpecialJump Configuration"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:936
-msgid "Cancel"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:937
-msgid "OK"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:949
-msgid "__ General settings __"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:950
-msgid "Enable SpecialJump plugin [restart GUI]"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:951
-msgid "SpecialJump entry in main menu [restart GUI]"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:952
-msgid "Enable SpecialJump debug output in normal logfile"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:954
-msgid "__ Keymap selection __"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:955
-msgid "Local keymap file"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:956
-msgid "Create your own keymap (instructions in the file):"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:959
-msgid "__ Fast zapping __"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:960
-msgid "Enable predictive fast zap mode"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:961
-msgid "Fast zap mode method of activating next channel"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:962
-msgid "Auto-zap benchmark mode (debug only, random hit/miss/off)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:963
-msgid ""
-"Also preload next channel if it is on the same transponder (recommended)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:964
-msgid "Enable zap speed measurement"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:965
-msgid "Zap speed infobox verbosity"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:966
-msgid "Zap speed infobox timeout"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:967
-msgid "Zap speed infobox x position"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:968
-msgid "Zap speed infobox y position"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:969
-msgid "Zap speed infobox anchor"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:970
-msgid "Zap speed measurement timeout (zap error) [ms]"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:971
-msgid "Auto-zap benchmark mode time between zaps [ms]"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:973
-msgid "__ Infobar settings __"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:974
-msgid ""
-"[OSD settings] Show infobar on skip (set to 'no' when using SpecialJump "
-"infobar)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:975
-msgid "[Timeshift settings] Show timeshift infobar"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:976
-msgid "Show SpecialJump infobar (set to 'yes')"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:977
-msgid ""
-"Show SpecialJump infobar on jumpNextMark/jumpPreviousMark (set to 'yes')"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:979
-msgid "__ Special jump (fast manual skipping of commercials using 2 keys) __"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:980
-msgid "Special jump 0 (initial value)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:981
-msgid "Special jump 1 after 1st direction change"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:982
-msgid "Special jump 2 (subsequent jump)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:983
-msgid "Special jump 3 (subsequent jump)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:984
-msgid "Special jump 4 (subsequent jump)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:985
-msgid "Special jump 5 (subsequent jump)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:986
-msgid "Special jump 6 (subsequent jump)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:987
-msgid "Special jump 7 (subsequent jump)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:988
-msgid "Special jump timeout"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:989
-msgid "Mute after SpecialJump"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:990
-msgid "Small SpecialJump: start at initial value no."
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:991
-msgid "SpecialJump infobar x position"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:992
-msgid "SpecialJump infobar y position"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:994
-msgid "__ Special jump 2 (on the multi functional P+/P- keys) __"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:995
-msgid "Special jump 0 on P+/P- (initial value)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:996
-msgid "Special jump 1 on P+/P- after 1st direction change"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:997
-msgid "Special jump 2 on P+/P- (subsequent jump)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:998
-msgid "Special jump 3 on P+/P- (subsequent jump)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:999
-msgid "Special jump 4 on P+/P- (subsequent jump)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1000
-msgid "Special jump 5 on P+/P- (subsequent jump)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1001
-msgid "Special jump 6 on P+/P- (subsequent jump)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1002
-msgid "Special jump 7 on P+/P- (subsequent jump)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1003
-msgid "Enable SpecialJump 2 on P+/P-"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1004
-msgid "After stopping timeshift by 'long OK', allow zapping for"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1005
 msgid "After jumping from timeshift to live TV, block zapping for"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1007
-msgid "__ Programmable jumps using up to 8 keys __"
+msgid "After stopping timeshift by 'long OK', allow zapping for"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1008
-msgid "Programmable jump 1"
+msgid "Also preload next channel if it is on the same transponder (recommended)"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1009
-msgid "Programmable jump 1 action"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1010
-msgid "Programmable jump 2"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1011
-msgid "Programmable jump 2 action"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1012
-msgid "Programmable jump 3"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1013
-msgid "Programmable jump 3 action"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1014
-msgid "Programmable jump 4"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1015
-msgid "Programmable jump 4 action"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1016
-msgid "Programmable jump 5"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1017
-msgid "Programmable jump 5 action"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1018
-msgid "Programmable jump 6"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1019
-msgid "Programmable jump 6 action"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1020
-msgid "Programmable jump 7"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1021
-msgid "Programmable jump 7 action"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1022
-msgid "Programmable jump 8"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1023
-msgid "Programmable jump 8 action"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1024
-msgid "Mute after programmable jump"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1026
-msgid "__ Zap (dual function P+/P- and play/pause) __"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1027
-msgid "Zap speed limit"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1028
-msgid "Zap from timeshift by pressing P+/P- twice within"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1029
-msgid "Zap from timeshift, warning message duration"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1030
-msgid "Zap from timeshift, warning message x position"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1031
-msgid "Zap from timeshift, warning message y position"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1032
-msgid "Protect large timeshift buffer in live TV (P+ required twice)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1033
-msgid "Protect large timeshift buffer in live TV (P- required twice)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1034
-msgid ""
-"Protect large timeshift buffer only in cinema mode (LCD brighness off, see "
-"below)"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1036
-msgid "__ Subtitle and audio toggling with a single key each __"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1037
-msgid "Subtitle toggle mode when pressing key only once within infobox timeout"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1038
-msgid ""
-"Subtitle toggle mode when pressing multiple times within infobox timeout"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1039
-msgid "Subtitle toggle infobox timeout"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1040
-msgid "Subtitle toggle infobox verbosity"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1041
-msgid "Subtitle infobox x position"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1042
-msgid "Subtitle infobox y position"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1043
-msgid "Subtitle infobox anchor"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1044
-msgid "Audio toggle infobox timeout"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1045
-msgid "Audio toggle infobox verbosity"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1046
-msgid "Audio toggle infobox x position"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1047
-msgid "Audio toggle infobox y position"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1048
 msgid "Audio toggle infobox anchor"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1050
-msgid "__ Fixed audio volumes (when remove controls TV volume) __"
+msgid "Audio toggle infobox timeout"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1051
-msgid "Volume for TV and recorded TV (.ts files)"
+msgid "Audio toggle infobox verbosity"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1052
-msgid "Volume for non .ts videos, audio track 1"
+msgid "Audio toggle infobox x position"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1053
-msgid "Volume for non .ts videos, audio track 2"
+msgid "Audio toggle infobox y position"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1054
-msgid "Volume for non .ts videos, audio track 3"
+msgid "Author"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1055
-msgid "Volume for non .ts videos, audio track 4"
+msgid "Auto-zap benchmark mode (debug only, random hit/miss/off)"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1056
-msgid "Volume for (nearly) muting after a jump"
+msgid "Auto-zap benchmark mode time between zaps [ms]"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1057
-msgid "Volume infobox timeout"
+msgid "Avoid double actions of a key"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1058
-msgid "Volume infobox x position"
+msgid "Call the plugin CutListEditor"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1059
-msgid "Volume infobox y position"
+msgid "Call the plugin MovieCut"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1060
-msgid "Volume infobox verbosity"
+msgid "Cinema mode: the LCD was switched dark with its key."
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1061
-msgid "[from AV menu] Audio auto volume level"
+msgid "Close"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1063
-msgid "__ Toggle LCD brightness by key __"
+msgid "Could not change keymap. Check that files exist and see log file for details."
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1064
+msgid "Delay of the first jump from live TV into the time shift"
+msgstr ""
+
+msgid "Disable preload for IPTV"
+msgstr ""
+
+msgid "Do not open the stream of the next channel in advance."
+msgstr ""
+
+msgid "Do nothing"
+msgstr ""
+
+msgid "EMC parental control"
+msgstr ""
+
+msgid "Enable SpecialJump 2 on P+/P-"
+msgstr ""
+
+msgid "Enable SpecialJump debug output in normal logfile"
+msgstr ""
+
+msgid "Enable SpecialJump plugin*"
+msgstr ""
+
+msgid "Enable predictive fast zap mode"
+msgstr ""
+
+msgid "Enable zap speed measurement"
+msgstr ""
+
+msgid "Enter PIN to show EMC hidden dirs"
+msgstr ""
+
+msgid "Enter the PIN for hidden directories of EMC"
+msgstr ""
+
+msgid "Fast manual skipping of commercials, and more..."
+msgstr ""
+
+msgid "Fast zap keeps a tuner busy. After this time without zapping the tuner is free for other functions until the next zap."
+msgstr ""
+
+msgid "For a key press while the infobox is not shown."
+msgstr ""
+
+msgid "For key presses while the infobox is shown."
+msgstr ""
+
+msgid "Forum"
+msgstr ""
+
+#, python-format
+msgid "Hard disk %s: %s"
+msgstr ""
+
+msgid "INFO"
+msgstr ""
+
+#, python-format
+msgid "Jump or number zap, key %d"
+msgstr ""
+
+msgid "Jump to next mark"
+msgstr ""
+
+msgid "Jump to previous mark"
+msgstr ""
+
+msgid "Keys for the functions of the plugin. 'keymap_FastZap_only.xml' does not change any key. For your own keys copy a keymap to keymap_user.xml, see keymap_instructions.txt in the directory of the plugin. Every other file keymap_*.xml in this directory can be selected too."
+msgstr ""
+
+msgid "Live TV is IPTV"
+msgstr ""
+
+#, python-format
+msgid "Live TV: %s, tuner %s"
+msgstr ""
+
+msgid "Local keymap file"
+msgstr ""
+
+msgid "Measure the time until the picture of the new channel is shown. Some boxes do not report this."
+msgstr ""
+
+msgid "Method of fast zap"
+msgstr ""
+
+msgid "Move down a screen"
+msgstr ""
+
+msgid "Move up a screen"
+msgstr ""
+
+msgid "Mute after SpecialJump"
+msgstr ""
+
+msgid "Mute after programmable jump"
+msgstr ""
+
+msgid "Needs one more free tuner. Fast in both directions, also after changing the direction."
+msgstr ""
+
+msgid "No"
+msgstr ""
+
+#, python-format
+msgid "Number zap, key %d"
+msgstr ""
+
+msgid "OK: play, without the event view"
+msgstr ""
+
+#, python-format
+msgid "Other active recordings: %d"
+msgstr ""
+
+msgid "P+/P- jump while the infobar is shown."
+msgstr ""
+
+msgid "P+: combined play and zap function"
+msgstr ""
+
+msgid "P-: combined pause and zap function"
+msgstr ""
+
+msgid "PGS file"
+msgstr ""
+
+msgid "Picture in Picture (debug only)"
+msgstr ""
+
+msgid "Picture in Picture, hidden (not recommended)"
+msgstr ""
+
+msgid "Preload the previous channel too"
+msgstr ""
+
+#, python-format
+msgid "Programmable jump %d"
+msgstr ""
+
+msgid "Programmable jump 1"
+msgstr ""
+
+msgid "Programmable jump 1 action"
+msgstr ""
+
+msgid "Programmable jump 2"
+msgstr ""
+
+msgid "Programmable jump 2 action"
+msgstr ""
+
+msgid "Programmable jump 3"
+msgstr ""
+
+msgid "Programmable jump 3 action"
+msgstr ""
+
+msgid "Programmable jump 4"
+msgstr ""
+
+msgid "Programmable jump 4 action"
+msgstr ""
+
+msgid "Programmable jump 5"
+msgstr ""
+
+msgid "Programmable jump 5 action"
+msgstr ""
+
+msgid "Programmable jump 6"
+msgstr ""
+
+msgid "Programmable jump 6 action"
+msgstr ""
+
+msgid "Programmable jump 7"
+msgstr ""
+
+msgid "Programmable jump 7 action"
+msgstr ""
+
+msgid "Programmable jump 8"
+msgstr ""
+
+msgid "Programmable jump 8 action"
+msgstr ""
+
+msgid "Protect large timeshift buffer in live TV (P+ required twice)"
+msgstr ""
+
+msgid "Protect large timeshift buffer in live TV (P- required twice)"
+msgstr ""
+
+msgid "Protect timeshift buffer only in cinema mode"
+msgstr ""
+
+#, python-format
+msgid "Recording: %s (%s), tuner %s"
+msgstr ""
+
+msgid "Release the tuner after"
+msgstr ""
+
+msgid "SRT file"
+msgstr ""
+
+msgid "SSA file"
+msgstr ""
+
+msgid "Set to 'no' when the infobar of SpecialJump is used, it would be covered."
+msgstr ""
+
+msgid "Show SpecialJump infobar (set to 'yes')"
+msgstr ""
+
+msgid "Show infobar when jumping to a mark"
+msgstr ""
+
+msgid "Show tuner and video information"
+msgstr ""
+
+msgid "Small SpecialJump: start at initial value no."
+msgstr ""
+
+msgid "Some boxes need a moment after the time shift was activated. Increase the value if the first jump back has no effect."
+msgstr ""
+
+msgid "Source code"
+msgstr ""
+
+msgid "Special jump 0 (initial value)"
+msgstr ""
+
+msgid "Special jump 0 on P+/P- (initial value)"
+msgstr ""
+
+msgid "Special jump 1 after 1st direction change"
+msgstr ""
+
+msgid "Special jump 1 on P+/P- after 1st direction change"
+msgstr ""
+
+msgid "Special jump 2 (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 2 on P+/P- (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 3 (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 3 on P+/P- (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 4 (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 4 on P+/P- (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 5 (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 5 on P+/P- (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 6 (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 6 on P+/P- (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 7 (subsequent jump)"
+msgstr ""
+
+msgid "Special jump 7 on P+/P- (subsequent jump)"
+msgstr ""
+
+msgid "Special jump timeout"
+msgstr ""
+
+msgid "Special thanks to"
+msgstr ""
+
+msgid "SpecialJump Configuration"
+msgstr ""
+
+msgid "SpecialJump backwards"
+msgstr ""
+
+msgid "SpecialJump backwards small"
+msgstr ""
+
+msgid "SpecialJump entry in main menu*"
+msgstr ""
+
+msgid "SpecialJump forwards"
+msgstr ""
+
+msgid "SpecialJump forwards small"
+msgstr ""
+
+msgid "SpecialJump infobar position, overwrite skin settings"
+msgstr ""
+
+msgid "SpecialJump infobar x position"
+msgstr ""
+
+msgid "SpecialJump infobar y position"
+msgstr ""
+
+msgid "Start teletext"
+msgstr ""
+
+msgid "Stop time shift / show movies"
+msgstr ""
+
+msgid "Subtitle infobox anchor"
+msgstr ""
+
+msgid "Subtitle infobox x position"
+msgstr ""
+
+msgid "Subtitle infobox y position"
+msgstr ""
+
+msgid "Subtitle order, key pressed once"
+msgstr ""
+
+msgid "Subtitle order, key pressed several times"
+msgstr ""
+
+msgid "Subtitle toggle infobox timeout"
+msgstr ""
+
+msgid "Subtitle toggle infobox verbosity"
+msgstr ""
+
+msgid "Switch the whole plugin on or off."
+msgstr ""
+
+msgid "The keys for small jumps start with this distance of the list."
+msgstr ""
+
+#, python-format
+msgid "The plugin '%s' is not installed."
+msgstr ""
+
+msgid "Timeshift: 'long OK' & zap"
+msgstr ""
+
+msgid "Timeshift: 2x P+/P- = zap"
+msgstr ""
+
+msgid "Timeshift: wait, then zap"
+msgstr ""
+
+msgid "Toggle LCD brightness"
+msgstr ""
+
+msgid "Toggle audio track"
+msgstr ""
+
+msgid "Toggle mark"
+msgstr ""
+
+msgid "Toggle mark in"
+msgstr ""
+
+msgid "Toggle mark out"
+msgstr ""
+
+msgid "Toggle subtitle track"
+msgstr ""
+
+msgid "Toggle subtitle track, skip teletext"
+msgstr ""
+
+msgid "Tune the next channel in advance on a free tuner, so that zapping with P+/P- is faster. Not used while Fast Channel Change of the box is active."
+msgstr ""
+
+#, python-format
+msgid "Tuners available for SpecialJump: %d"
+msgstr ""
+
+#, python-format
+msgid "Tuners installed: %d"
+msgstr ""
+
+#, python-format
+msgid "Tuners used by other recordings: %d"
+msgstr ""
+
 msgid "Turn LCD on again on event change"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1095
-msgid "Quit without saving changes ?"
+msgid "Use 'fake recording'. Nothing is written to the disk."
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1254
-msgid ""
-"Could not change keymap. Check that files exist and see log file for details."
+msgid "Use the position of these settings, even if the skin has its own one."
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:1669
-msgid "no (InfoBar and self.InfoBar_instance)"
+msgid "Useful if the remote control changes the volume of the TV and not the one of the box."
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:2264
+msgid "VOB file"
+msgstr ""
+
+msgid "Version"
+msgstr ""
+
+msgid "Video content:"
+msgstr ""
+
+msgid "Volume for (nearly) muting after a jump"
+msgstr ""
+
+msgid "Volume for TV and recorded TV (.ts files)"
+msgstr ""
+
+msgid "Volume for non .ts videos, audio track 1"
+msgstr ""
+
+msgid "Volume for non .ts videos, audio track 2"
+msgstr ""
+
+msgid "Volume for non .ts videos, audio track 3"
+msgstr ""
+
+msgid "Volume for non .ts videos, audio track 4"
+msgstr ""
+
+msgid "Volume infobox timeout"
+msgstr ""
+
+msgid "Volume infobox verbosity"
+msgstr ""
+
+msgid "Volume infobox x position"
+msgstr ""
+
+msgid "Volume infobox y position"
+msgstr ""
+
+msgid "What is shown after every zap."
+msgstr ""
+
+msgid "Yes"
+msgstr ""
+
+msgid "Zap from timeshift by pressing P+/P- twice within"
+msgstr ""
+
+msgid "Zap from timeshift, warning message duration"
+msgstr ""
+
+msgid "Zap from timeshift, warning message x position"
+msgstr ""
+
+msgid "Zap from timeshift, warning message y position"
+msgstr ""
+
+msgid "Zap speed infobox anchor"
+msgstr ""
+
+msgid "Zap speed infobox timeout"
+msgstr ""
+
+msgid "Zap speed infobox verbosity"
+msgstr ""
+
+msgid "Zap speed infobox x position"
+msgstr ""
+
+msgid "Zap speed infobox y position"
+msgstr ""
+
+msgid "Zap speed limit"
+msgstr ""
+
+msgid "Zap speed measurement timeout (zap error) [ms]"
+msgstr ""
+
+msgid "Zaps on its own and compares the zap times. Only for tests."
+msgstr ""
+
+msgid "[OSD settings] Show infobar on skip"
+msgstr ""
+
+msgid "[Timeshift settings] Show timeshift infobar"
+msgstr ""
+
+msgid "[from AV menu] Audio auto volume level"
+msgstr ""
+
+msgid "__ Fast zapping __"
+msgstr ""
+
+msgid "__ Fixed audio volumes (when remove controls TV volume) __"
+msgstr ""
+
+msgid "__ General settings __"
+msgstr ""
+
+msgid "__ Infobar settings __"
+msgstr ""
+
+msgid "__ Keymap selection __"
+msgstr ""
+
+msgid "__ Programmable jumps using up to 8 keys __"
+msgstr ""
+
+msgid "__ Special jump (fast manual skipping of commercials using 2 keys) __"
+msgstr ""
+
+msgid "__ Special jump 2 (on the multi functional P+/P- keys) __"
+msgstr ""
+
+msgid "__ Subtitle and audio toggling with a single key each __"
+msgstr ""
+
+msgid "__ Toggle LCD brightness by key __"
+msgstr ""
+
+msgid "__ Zap (dual function P+/P- and play/pause) __"
+msgstr ""
+
+#, python-format
+msgid "activate subtitle track %d"
+msgstr ""
+
+msgid "active"
+msgstr ""
+
+msgid "bottom"
+msgstr ""
+
+#, python-format
+msgid "change to audio track %d"
+msgstr ""
+
+msgid "default"
+msgstr ""
+
+msgid "do nothing"
+msgstr ""
+
+msgid "embedded"
+msgstr ""
+
+msgid "fake recording"
+msgstr ""
+
+msgid "fast"
+msgstr ""
+
+msgid "full statistics"
+msgstr ""
+
+msgid "hide"
+msgstr ""
+
+#, python-format
+msgid "jump %s"
+msgstr ""
+
+msgid "just zap"
+msgstr ""
+
+msgid "just zap, stop at error"
+msgstr ""
+
+msgid "miss"
+msgstr ""
+
+msgid "never"
+msgstr ""
+
+msgid "never zap"
+msgstr ""
+
+msgid "no change"
+msgstr ""
+
+msgid "no delay"
+msgstr ""
+
+msgid "no infobox"
+msgstr ""
+
+msgid "no limit"
+msgstr ""
+
+msgid "no message"
+msgstr ""
+
+msgid "no mute"
+msgstr ""
+
+msgid "no protection, always zap"
+msgstr ""
+
+msgid "none"
+msgstr ""
+
+msgid "none, the plugin is switched off"
+msgstr ""
+
+msgid "off"
+msgstr ""
+
+msgid "on-off-on-off"
+msgstr ""
+
+msgid "one line per track"
+msgstr ""
+
+msgid "random"
+msgstr ""
+
+msgid "random, stop at error"
+msgstr ""
+
+msgid "show"
+msgstr ""
+
+msgid "single line"
+msgstr ""
+
+msgid "sleeping"
+msgstr ""
+
+msgid "teletext"
+msgstr ""
+
+msgid "toggle in"
+msgstr ""
+
+msgid "toggle out"
+msgstr ""
+
+msgid "top"
+msgstr ""
+
+msgid "total"
+msgstr ""
+
+msgid "undef."
+msgstr ""
+
 msgid "unknown"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:2313
-#, python-format
-msgid "SpecialJump: no service%d"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:2696
-msgid "Infobar is MoviePlayer\n"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:2700
-msgid "Infobar is InfoBar\n"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:2753
 msgid "unknown service"
 msgstr ""
 
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:2781
-msgid "pipShown is True\n"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:2783
-msgid "pipShown is False\n"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:2785
-msgid "fastZapPipActive is True\n"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:2787
-msgid "fastZapPipActive is False\n"
-msgstr ""
-
-#: usr/lib/enigma2/python/Plugins/Extensions/SpecialJump/plugin.py:2806
-msgid "HDD status detection failed\n"
+msgid "volume"
 msgstr ""

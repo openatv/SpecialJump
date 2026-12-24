@@ -13,6 +13,6 @@ setup(name='enigma2-plugin-extensions-specialjump',
        description="Fast manual skipping of commercials, fast zapping and more.",
        package_dir={pkg: folder},
        packages=[pkg],
-       package_data={pkg: ['*.png', 'images/*.png', 'buttons/*.png', '*.xml', '*.txt', 'locale/*/LC_MESSAGES/*.mo']},
+       package_data={pkg: ['*.png', '*.xml', '*.txt', 'locale/*/LC_MESSAGES/*.mo']},
        cmdclass=setup_translate.cmdclass,  # for translation
       )
