@@ -1,0 +1,17 @@
+# Text files are stored and checked out with Linux line endings (LF), also on Windows:
+# the plugin runs on Linux receivers, where a CRLF breaks shell scripts.
+* text=auto eol=lf
+
+# Binary files: never converted
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.webp binary
+*.ttf binary
+*.otf binary
+*.mo binary
+*.zip binary
+*.gz binary
+*.ipk binary
